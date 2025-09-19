@@ -1,0 +1,31 @@
+.leaflet-container {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    z-index: 1;
+  }
+  
+  .leaflet-control-zoom {
+    border: none;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  
+  .leaflet-bar a {
+    background-color: #fff;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .leaflet-bar a:hover {
+    background-color: #f4f4f4;
+  }
+  
+  .leaflet-popup-content-wrapper {
+    border-radius: 8px;
+  }
+  
+  .leaflet-popup-content {
+    margin: 12px;
+    font-size: 14px;
+  }
